@@ -142,6 +142,7 @@
     <ClCompile Include="ProblemaClasaH.cpp" />
     <ClCompile Include="problemaClasaMasina.cpp" />
     <ClCompile Include="seminar1-2.cpp" />
+    <ClCompile Include="seminar10.cpp" />
     <ClCompile Include="seminar3.cpp" />
     <ClCompile Include="seminar4.cpp" />
     <ClCompile Include="seminar5.cpp" />
